@@ -1,0 +1,54 @@
+body {
+    text-align: center;
+    margin: 100px auto 0;
+    border-radius: black
+  
+
+}
+
+#quiz {
+    border-radius: 10px;
+    border-style:groove;
+    margin:100px auto 0;
+    border-color: black;
+}
+
+html {
+    background-color: darkgray;
+}
+
+header {
+    font-size: 50px;
+    font-family: "oregano", cursive;
+}
+
+
+button {
+    background:antiquewhite;
+    color: black;
+    font-weight: 100;
+    width: 100%;
+
+}
+
+.quiz-buttons {
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+    font-size: 20px;
+    display: grid;
+    grid-template-columns:repeat (2, auto);
+}
+
+#nextQuestion {
+    padding: 10px;
+    margin-top: 40px;
+}
+
+#question {
+    font-size: 30px;
+}
+
+.displayFeedback {
+    font-size: 20px;
+}
